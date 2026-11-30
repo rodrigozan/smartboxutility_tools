@@ -96,7 +96,7 @@ Todas as skills listadas abaixo são de uso obrigatório nas fases indicadas:
 ### Sprint 0.5 — Fundação Next.js
 *Skills obrigatórias:* `ui-ux-pro-max`, `motion`, `writing-style-and-tone`, `ai-search-optimization`, `suporte-diagnostico`.
 
-- [ ] Setup do projeto Next.js (App Router, Tailwind CSS, TypeScript, ícones Lucide).
+- [X] Setup do projeto Next.js (App Router, Tailwind CSS, TypeScript, ícones Lucide).
 - [ ] Implementação do layout responsivo fiel aos mockups aprovados na Sprint 0.
 - [ ] Componente centralizado de anúncio AdSense (`AdBanner`) com tamanhos responsivos e fallbacks visuais durante o desenvolvimento.
 - [ ] Implementação das páginas institucionais com redação cuidada via `writing-style-and-tone`:
