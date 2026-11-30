@@ -1,0 +1,5 @@
+# As regras de ignore do projeto ficam centralizadas no .gitignore da raiz
+# do repositório (../.gitignore), que cobre app/, pacotes futuros e a raiz.
+#
+# Este arquivo existe apenas para evitar que ferramentas que geram um
+# .gitignore local (como o create-next-app) recriem regras conflitantes aqui.

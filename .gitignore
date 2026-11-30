@@ -1,48 +1,135 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# ===========================================================================
+# Smart Utility Box — .gitignore
+#
+# O projeto Next.js vive em app/, mas os padrões abaixo NÃO são ancorados na
+# raiz ("/"): assim cobrem app/, futuros pacotes e uma eventual migração do
+# Next.js para a raiz do repositório.
+# ===========================================================================
 
-# dependencies
-/node_modules
-/.pnp
+# ---------------------------------------------------------------------------
+# Dependências
+# ---------------------------------------------------------------------------
+node_modules/
+.pnp
 .pnp.*
 .yarn/*
 !.yarn/patches
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+!.yarn/sdks
+.yarnrc.yml.cache
+.pnpm-store/
+.npm/
 
-# testing
-/coverage
+# ---------------------------------------------------------------------------
+# Build / artefatos Next.js
+# ---------------------------------------------------------------------------
+.next/
+.next-*
+out/
+build/
+dist/
+.turbo/
+.swc/
+.vercel/
+.netlify/
+.parcel-cache/
+.nuxt/
+.svelte-kit/
 
-# next.js
-/.next/
-/out/
+# ---------------------------------------------------------------------------
+# Tipos gerados
+# ---------------------------------------------------------------------------
+next-env.d.ts
+*.tsbuildinfo
 
-# production
-/build
-
-# misc
-.DS_Store
+# ---------------------------------------------------------------------------
+# Variáveis de ambiente e segredos
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.env*.local
 *.pem
+*.p12
+*.key
+*.crt
+secrets.*
 
-# debug
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
 
-# local env files
-.env*.local
-.env
+# ---------------------------------------------------------------------------
+# Testes e cobertura
+# ---------------------------------------------------------------------------
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+.vitest/
+.storybook-out/
+storybook-static/
 
-# vercel
-.vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-# cache
-.cache
+# ---------------------------------------------------------------------------
+# Caches e ferramentas
+# ---------------------------------------------------------------------------
+.cache/
 .eslintcache
-.turbo
-.swc
+.stylelintcache
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+.history/
+
+# ---------------------------------------------------------------------------
+# Sistema operacional
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+ehthumbs.db
+desktop.ini
+Icon?
+
+# ---------------------------------------------------------------------------
+# Arquivos temporários e runtime (downloaders via yt-dlp)
+# ---------------------------------------------------------------------------
+tmp/
+temp/
+downloads/
+uploads/
+*.part
+*.ytdl
+*.pid
+*.seed
+
+# ---------------------------------------------------------------------------
+# Scripts auxiliares em Python (integração com yt-dlp)
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------------------------------------------------------------------------
+# Configurações locais de agentes/IA (não versionar preferências pessoais)
+# ---------------------------------------------------------------------------
+.claude/settings.local.json
