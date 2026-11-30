@@ -29,10 +29,13 @@ Total: 17 ferramentas (10 existentes a recriar como páginas Next.js + 5 novas).
 
 ## Plano de execução
 
-### Sprint 0 — Fundação
+### Sprint 0 — Análise e validação
 
 - Análise das skills e do CLAUDE.md do projeto
 - Criação dos mockups de layout em artefato de acordo com pesquisa de skills
+
+### Sprint 0.5 — Fundação
+  
 - Projeto Next.js (sem banco), estrutura de rotas, layout base responsivo, menu e rodapé
 - Página inicial com a grade de ferramentas por categoria
 - Páginas de categoria
