@@ -21,15 +21,18 @@ Projeto pertencente à **PhanterAI Creative Agency**.
 | Conversores e calculadoras | Currency Converter, Unit Converter*, Date Calculator*, Time Zone Converter* |
 | Geradores | QR CodeZ, Emoji Search |
 | Lazer e dia a dia | Baby Name Sorter, Realm Cartographer, Supermarket List |
+| Content Creator | YouTube Downloader, Instagram Donwloader, TikTok Downloader |
 
 \* Ferramenta nova, ainda não existe em nenhum repositório.
 
-Total: 15 ferramentas (10 existentes a recriar como páginas Next.js + 5 novas).
+Total: 17 ferramentas (10 existentes a recriar como páginas Next.js + 5 novas).
 
 ## Plano de execução
 
 ### Sprint 0 — Fundação
 
+- Análise das skills e do CLAUDE.md do projeto
+- Criação dos mockups de layout em artefato de acordo com pesquisa de skills
 - Projeto Next.js (sem banco), estrutura de rotas, layout base responsivo, menu e rodapé
 - Página inicial com a grade de ferramentas por categoria
 - Páginas de categoria
@@ -57,7 +60,9 @@ Total: 15 ferramentas (10 existentes a recriar como páginas Next.js + 5 novas).
 | 12 | Keywords Generator | Texto |
 | 13 | Baby Name Sorter | Lazer e dia a dia |
 | 14 | Supermarket List | Lazer e dia a dia |
-| 15 | Realm Cartographer | Lazer e dia a dia |
+| 15 | YouTube Downloader (downloader de vídeos longos e shorts) | Content Creators |
+| 16 | Instagram Downloader (downloader de reels, posts e carrosséis) | Content Creators |
+| 17 | Tiktok Downloader (downloader de vídeos curtos, longos e posts) | Content Creators |
 
 ### Entregas de cada sprint
 
@@ -69,4 +74,4 @@ Total: 15 ferramentas (10 existentes a recriar como páginas Next.js + 5 novas).
 
 ### Observação sobre as ferramentas existentes
 
-Keywords Generator, Baby Name Sorter, Image Resizer, Converterz, Img Converterz e QR CodeZ estão nos repositórios só como build compilado, sem código-fonte. Precisam ser recriadas como páginas Next.js, a menos que o código-fonte original seja localizado.
+Keywords Generator, Baby Name Sorter, Image Resizer, Converterz, Img Converterz e QR CodeZ estão nos repositórios só como build compilado, sem código-fonte. Precisam ser recriadas como páginas Next.js, a menos que o código-fonte original seja localizado. No VPS onde o projeto está sendo desenvolvido existe o Phantertools, um hub de ferramentas de criadores de conteúdo. Lá existe api e web que baixam conteúdos de redes sociais, analise o que já existe e veja se existe como reaproveitar código copiando, ou é mais fácil fazer do zero.
