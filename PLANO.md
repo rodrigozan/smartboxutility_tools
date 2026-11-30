@@ -80,16 +80,17 @@ Todas as skills listadas abaixo são de uso obrigatório nas fases indicadas:
 ### Sprint 0 — Análise, Validação e Mockups Fundamentais
 *Skills obrigatórias:* `appplanning`, `competitive-analysis`, `ui-ux-pro-max`, `frontend-design`, `apple-design`, `web-artifacts-builder`, `ai-search-optimization`.
 
-- [ ] Análise técnica do repositório, configuração do ambiente e alinhamento com `CLAUDE.md`.
-- [ ] Benchmarking de UX e monetização com `competitive-analysis` analisando os maiores hubs de ferramentas gratuitos (10015.io, TinyWow, Omnicalculator).
-- [ ] Definição do Design System (tokens, paletas dark/light, tipografia e espaçamentos) com `ui-ux-pro-max`.
-- [ ] **Criação de Mockups Obrigatórios (em artefatos interativos com `web-artifacts-builder`):**
+- [X] Análise técnica do repositório, configuração do ambiente e alinhamento com `CLAUDE.md`. → `docs/sprint-0/01-analise-tecnica.md`
+- [X] Benchmarking de UX e monetização com `competitive-analysis` analisando os maiores hubs de ferramentas gratuitos (10015.io, TinyWow, Omnicalculator). → `docs/sprint-0/02-benchmark.md`
+- [X] Definição do Design System (tokens, paletas dark/light, tipografia e espaçamentos) com `ui-ux-pro-max`. → `design-system/smart-utility-box/MASTER.md` e `tokens.css`
+- [X] **Criação de Mockups Obrigatórios (em artefatos interativos com `web-artifacts-builder`):** → `mockups/sprint-0/`, `docs/sprint-0/05-mockups.md`, https://claude.ai/artifact/FcfEYvtbGYHAy86pAMhfbR
   - **Mockup 0.1:** Layout base (Navbar com drawer estilo Apple, Footer e Banner de consentimento de cookies).
   - **Mockup 0.2:** Página Inicial (Hero, barra de pesquisa rápida de ferramentas, grade categorizada e espaços de anúncio).
   - **Mockup 0.3:** Páginas de Categoria (listagem filtrada, badges de ferramentas e anúncios laterais).
   - **Mockup 0.4:** Template de Artigo e Hub de Conteúdo (leitura fluida, links para ferramentas e banners in-content).
   - **Mockup 0.5:** Template de Páginas Institucionais (Sobre nós, Contato, Termos e Privacidade).
-- [ ] Validação e aprovação dos mockups antes de prosseguir para a fundação.
+- [ ] Validação e aprovação dos mockups antes de prosseguir para a fundação. (aguardando o Rod; itens em `docs/sprint-0/05-mockups.md`, seção "Para aprovar")
+- [X] Estrutura de SEO/GEO por template com `ai-search-optimization`. → `docs/sprint-0/04-seo-geo.md`
 
 ---
 

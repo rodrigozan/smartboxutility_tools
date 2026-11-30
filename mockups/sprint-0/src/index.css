@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --v-bg: light-dark(#e9e6e4, #0c0c0d);
+  --v-bar: light-dark(#ffffff, #19191b);
+  --v-ink: light-dark(#17181c, #f2efee);
+  --v-mute: light-dark(#5a5c63, #a5a2a0);
+  --v-line: light-dark(#dcd6d3, #2c2b2f);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--v-bg); color: var(--v-ink); font: 14px/1.4 "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif; overflow: hidden; }
+.viewer { height: 100%; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+.vbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px max(16px, 2vw); padding-top: calc(10px + env(safe-area-inset-top, 0px)); background: var(--v-bar); border-bottom: 1px solid var(--v-line); }
+.vbar-title { display: grid; line-height: 1.15; }
+.vbar-title span { color: var(--v-mute); font-size: 13px; }
+.vtabs { display: flex; gap: 4px; overflow-x: auto; max-width: 100%; }
+.vtabs button, .seg button { border: 0; background: transparent; color: var(--v-mute); font: 700 14px inherit; font-family: inherit; padding: 8px 10px; border-radius: 8px; cursor: pointer; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; min-height: 36px; }
+.vtabs button span { font-variant-numeric: tabular-nums; opacity: .7; }
+.vtabs button[aria-current="page"] { background: var(--v-ink); color: var(--v-bar); }
+.vtools { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+.seg { display: inline-flex; border: 1px solid var(--v-line); border-radius: 10px; padding: 2px; }
+.seg button[aria-pressed="true"] { background: var(--v-bg); color: var(--v-ink); }
+.stage { min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; padding: 0; }
+.stage.mobile { padding: 16px; }
+.frame { position: relative; width: 100%; height: 100%; overflow: hidden; background: #fff; }
+.stage.mobile .frame { width: min(390px, 100%); border-radius: 28px; border: 8px solid #17181c; box-shadow: 0 20px 50px -20px rgba(0,0,0,.5); }
+.scroller { position: absolute; inset: 0; overflow-y: auto; overflow-x: hidden; }
+.overlay-host { position: absolute; inset: 0; pointer-events: none; min-height: 0; background: transparent; }
+.overlay-host > * { pointer-events: auto; }
+.overlay-host .scrim[style*="pointer-events: none"] { pointer-events: none; }
+@media (max-width: 760px) { .vbar-title { display: none; } .vtools { margin-left: 0; } }

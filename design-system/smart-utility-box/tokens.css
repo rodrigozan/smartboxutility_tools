@@ -1,0 +1,82 @@
+/* Smart Utility Box · tokens do design system (gerado a partir dos mockups da Sprint 0).
+   Uso no Next: importar em app/globals.css. Tema escuro por [data-theme="dark"] e por prefers-color-scheme. */
+:root {
+  --bg: #ffffff;
+  --surface: #f6f3f2;
+  --surface-2: #ece7e5;
+  --ink: #17181c;
+  --ink-2: #4b4d55;
+  --line: #e2dcda;
+  --brand: #c8261a;
+  --brand-ink: #ffffff;
+  --brand-deep: #9e1d13;
+  --tape: #ffd23f;
+  --tape-ink: #17181c;
+  --ok: #17734a;
+  --err: #b42318;
+  --focus: #1b5fd6;
+  --ad: repeating-linear-gradient(135deg, #f6f3f2 0 10px, #efeae8 10px 20px);
+  --c-texto: #2b59c3;
+  --c-imagens: #0e7c66;
+  --c-conversores: #7a4cc2;
+  --c-geradores: #9a6412;
+  --c-lazer: #b83269;
+  --c-creator: #30343c;
+  --r-s: 6px;
+  --r-m: 10px;
+  --r-l: 16px;
+  --shadow: 0 1px 0 rgba(23, 24, 28, .06), 0 8px 24px -12px rgba(23, 24, 28, .25);
+  --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --text: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --spring: cubic-bezier(.32, .72, 0, 1);
+  --gutter: max(5cqw, 16px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --bg: #131315;
+  --surface: #1c1b1e;
+  --surface-2: #26252a;
+  --ink: #f2efee;
+  --ink-2: #aeaaa8;
+  --line: #2e2c31;
+  --brand: #ff5a46;
+  --brand-ink: #17181c;
+  --brand-deep: #ff8173;
+  --tape: #f5c518;
+  --ok: #4cc38a;
+  --err: #ff7b6e;
+  --focus: #7aa7ff;
+  --ad: repeating-linear-gradient(135deg, #1c1b1e 0 10px, #222125 10px 20px);
+  --c-texto: #8fb0ff;
+  --c-imagens: #4fd1b0;
+  --c-conversores: #c4a2ff;
+  --c-geradores: #f0b75a;
+  --c-lazer: #ff8fbd;
+  --c-creator: #c9ccd3;
+  --shadow: 0 1px 0 rgba(0, 0, 0, .4), 0 10px 30px -12px rgba(0, 0, 0, .7);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131315;
+  --surface: #1c1b1e;
+  --surface-2: #26252a;
+  --ink: #f2efee;
+  --ink-2: #aeaaa8;
+  --line: #2e2c31;
+  --brand: #ff5a46;
+  --brand-ink: #17181c;
+  --brand-deep: #ff8173;
+  --tape: #f5c518;
+  --ok: #4cc38a;
+  --err: #ff7b6e;
+  --focus: #7aa7ff;
+  --ad: repeating-linear-gradient(135deg, #1c1b1e 0 10px, #222125 10px 20px);
+  --c-texto: #8fb0ff;
+  --c-imagens: #4fd1b0;
+  --c-conversores: #c4a2ff;
+  --c-geradores: #f0b75a;
+  --c-lazer: #ff8fbd;
+  --c-creator: #c9ccd3;
+  --shadow: 0 1px 0 rgba(0, 0, 0, .4), 0 10px 30px -12px rgba(0, 0, 0, .7);
+}
